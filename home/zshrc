@@ -60,6 +60,7 @@ alias code="/Applications/Visual\ Studio\ Code.app/contents/Resources/app/bin/co
 # ─── Hashes (raccourcis répertoires) ──────────────────────────────────────────
 # Usage: cd ~bdt, cd ~bdp, etc.
 
+hash -d galec=$HOME/Documents/Code/Galec
 hash -d bdt=$HOME/Documents/Code/Galec/bigdata-data-transfert
 hash -d bdp=$HOME/Documents/Code/Galec/bigdata-data-processing
 hash -d iac=$HOME/Documents/Code/Galec/bigdata-iac
