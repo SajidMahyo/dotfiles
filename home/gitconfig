@@ -1,0 +1,20 @@
+[user]
+	name = Sajid MAHYO
+	email = mahyosajid@gmail.com
+	username = SajidMahyo
+[push]
+	autoSetupRemote = true
+
+[core]
+	editor = code --wait
+	excludesfile = /Users/sajidmahyo/.gitignore
+
+[includeIf "gitdir:/Users/sajidmahyo/Documents/Code/Galec/"]
+	path = /Users/sajidmahyo/Documents/Code/Galec/.gitconfig
+[credential]
+	helper = cache
+[filter "lfs"]
+	process = git-lfs filter-process
+	required = true
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
