@@ -26,6 +26,8 @@ link: backup
     ln -sf {{dotfiles}}/config/starship.toml ~/.config/starship.toml
     mkdir -p ~/.config/ghostty
     ln -sf {{dotfiles}}/config/ghostty/config ~/.config/ghostty/config
+    mkdir -p ~/.config/karabiner
+    ln -sf {{dotfiles}}/config/karabiner/karabiner.json ~/.config/karabiner/karabiner.json
     @echo "Symlinks créés."
 
 # Applique les préférences macOS
@@ -41,6 +43,7 @@ backup:
     [ -f ~/.zshrc ] && [ ! -L ~/.zshrc ] && cp ~/.zshrc ~/.dotfiles_backup/zshrc.backup || true
     [ -f ~/.gitconfig ] && [ ! -L ~/.gitconfig ] && cp ~/.gitconfig ~/.dotfiles_backup/gitconfig.backup || true
     [ -f ~/.config/starship.toml ] && [ ! -L ~/.config/starship.toml ] && cp ~/.config/starship.toml ~/.dotfiles_backup/starship.toml.backup || true
+    [ -f ~/.config/karabiner/karabiner.json ] && [ ! -L ~/.config/karabiner/karabiner.json ] && cp ~/.config/karabiner/karabiner.json ~/.dotfiles_backup/karabiner.json.backup || true
     @echo "Backup terminé dans ~/.dotfiles_backup/"
 
 # Met à jour le repo avec les configs actuelles (si modifiées via symlinks)

@@ -1,6 +1,3 @@
-# Taps
-tap "homebrew/bundle"
-
 # Formulas
 brew "just"
 brew "starship"
@@ -14,5 +11,6 @@ brew "yamlfmt"
 
 # Casks
 cask "ghostty"
+cask "karabiner-elements"
 cask "maccy"
-cask "google-cloud-sdk"
+cask "gcloud-cli"

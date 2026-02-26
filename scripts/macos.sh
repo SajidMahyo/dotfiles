@@ -55,6 +55,13 @@ defaults write com.apple.dock show-recents -bool false
 defaults write com.apple.dock mru-spaces -bool false
 
 # ══════════════════════════════════════════════════════════════════════════════
+# Applications au démarrage
+# ══════════════════════════════════════════════════════════════════════════════
+
+# Karabiner-Elements
+osascript -e 'tell application "System Events" to make login item at end with properties {path:"/Applications/Karabiner-Elements.app", hidden:true}'
+
+# ══════════════════════════════════════════════════════════════════════════════
 # Appliquer les changements
 # ══════════════════════════════════════════════════════════════════════════════
 
