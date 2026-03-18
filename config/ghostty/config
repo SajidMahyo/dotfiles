@@ -1,5 +1,11 @@
 # Ghostty
 
+# Quick Terminal (dropdown avec Hyper+Space)
+quick-terminal-position = top
+quick-terminal-screen = main
+quick-terminal-animation-duration = 0.15
+keybind = global:cmd+ctrl+opt+shift+space=toggle_quick_terminal
+
 # Apparence
 theme = "Catppuccin Mocha"
 font-family = FiraCode Nerd Font
