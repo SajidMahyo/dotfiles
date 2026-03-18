@@ -71,3 +71,7 @@ hash -d pocsue=$HOME/Documents/Code/Galec/bigdata-poc-sue
 # Prompt moderne et rapide (doit être initialisé en dernier)
 
 eval "$(starship init zsh)"
+
+
+# Claude Code wrapper pour Galec (Vertex AI)
+alias claude-galec='CLAUDE_CONFIG_DIR=/Users/sajidmahyo/.claude-galec claude'
